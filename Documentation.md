@@ -1,0 +1,1 @@
+Check out the Nutscript wiki at https://nutscript.miraheze.org/wiki/Main_Page
