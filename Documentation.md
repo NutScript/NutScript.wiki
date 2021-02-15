@@ -1,1 +1,1 @@
-Check out the Nutscript wiki at https://nutscript.miraheze.org/wiki/Main_Page
+Check out the NutScript wiki at https://nutscript.miraheze.org/wiki/Main_Page
